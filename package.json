@@ -1,0 +1,14 @@
+{
+ "name": "shooting-fire",
+ "version": "1.0.0",
+ "private": true,
+ "dependencies": {
+  "@capacitor/core": "^8",
+  "@capacitor/android": "^8",
+  "@capacitor/app": "^8"
+ },
+ "devDependencies": {
+  "@capacitor/cli": "^8",
+  "@capacitor/assets": "^3"
+ }
+}
